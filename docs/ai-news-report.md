@@ -1,37 +1,35 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年11月28日 06:09
+**生成时间**: 2026年11月29日 05:29
 
 ---
 
 ## 🎯 核心动态
 
-- **Show HN: WikiVectors – makes any LLM smarter**
+- **Tell HN: Don't use AI to write your comments or they'll get automatically killed**
   - 来源: Hacker News | 热度: 3分
-  - 链接: https://wikivectors.com/
+  - 链接: https://news.ycombinator.com/item?id=50685061
 
-- **Google adding official Google AI plan support to Pi coding agent**
+- **Code-driven AI illustrations more useful than images from dedicated image models**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://github.com/earendil-works/pi/pull/12614
+  - 链接: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 
-- **Defense Against the Algorithm Might Be Thousands of Years Old**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.nytimes.com/2026/11/27/opinion/religion-revival-technology.html
-
-- **Show HN: A web scraper for your AI agents**
+- **Show HN: Appstore for your AI (that also checks for malware)**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://atlas-compiler.com/
+  - 链接: https://calyban.com/
 
-- **OpenAI claims to have solved a 57-year-old math problem at the heart of AI**
+- **DeepMind chief says recent leap in AI capabilities is from self-improvement**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://thenewstack.io/openai-matrix-multiplication-exponent/
+  - 链接: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1
+
+- **Feds shut $6B Indiana lender in biggest bank failure in over two years**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **LLM**: 出现 3 次
-- **OpenAI**: 出现 1 次
-- **model**: 出现 1 次
+- **model**: 出现 2 次
 - **Claude**: 出现 1 次
 
 
