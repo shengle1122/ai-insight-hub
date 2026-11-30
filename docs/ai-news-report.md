@@ -1,44 +1,45 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年11月29日 05:29
+**生成时间**: 2026年11月30日 05:59
 
 ---
 
 ## 🎯 核心动态
 
-- **Tell HN: Don't use AI to write your comments or they'll get automatically killed**
-  - 来源: Hacker News | 热度: 3分
-  - 链接: https://news.ycombinator.com/item?id=50685061
+- **Google CEO promises to review Gemini-related Google account bans**
+  - 来源: Hacker News | 热度: 8分
+  - 链接: https://twitter.com/sundarpichai/status/2127253022636130380
 
-- **Code-driven AI illustrations more useful than images from dedicated image models**
+- **TrenTorch: Learn machine learning by building it**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+  - 链接: https://trentorch.com/
 
-- **Show HN: Appstore for your AI (that also checks for malware)**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://calyban.com/
+- **Full water bottles may soon pass US airport security**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://www.executivetraveller.com/tsa-precheck-full-water-bottles
 
-- **DeepMind chief says recent leap in AI capabilities is from self-improvement**
+- **Show HN: MinGent – A supply-chain-resistant AI agent for Windows**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1
+  - 链接: https://mingent.org/
 
-- **Feds shut $6B Indiana lender in biggest bank failure in over two years**
+- **GlycoPezil – Daily Wellness and Blood Sugar Support**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic
+  - 链接: https://open.spotify.com/episode/4rIzBEWJPkLysPuY0E3vD7
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 2 次
-- **Claude**: 出现 1 次
+- **model**: 出现 4 次
+- **LLM**: 出现 3 次
+- **Gemini**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Spectrum Adaptation of AI-Native Autoencoder Communications ...](http://arxiv.org/abs/2611.34942v1)
-- [Tokenisation is not in APX...](http://arxiv.org/abs/2611.34938v1)
-- [Can image generation help visual reasoning? An empirical stu...](http://arxiv.org/abs/2611.34935v1)
+- [Model Capacity and the Limits of Reconstruction Metrics in E...](http://arxiv.org/abs/2611.37317v1)
+- [MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Refe...](http://arxiv.org/abs/2611.37309v1)
+- [Unmix Drift: Component-Wise Drift Representation for Online ...](http://arxiv.org/abs/2611.37305v1)
 
 ### 热门项目
 
