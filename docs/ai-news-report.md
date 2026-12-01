@@ -1,45 +1,38 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年11月30日 05:59
+**生成时间**: 2026年12月01日 14:06
 
 ---
 
 ## 🎯 核心动态
 
-- **Google CEO promises to review Gemini-related Google account bans**
-  - 来源: Hacker News | 热度: 8分
-  - 链接: https://twitter.com/sundarpichai/status/2127253022636130380
-
-- **TrenTorch: Learn machine learning by building it**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://trentorch.com/
-
-- **Full water bottles may soon pass US airport security**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.executivetraveller.com/tsa-precheck-full-water-bottles
-
-- **Show HN: MinGent – A supply-chain-resistant AI agent for Windows**
+- **Show HN: Daily Canvas Project – one shared canvas that resets every day**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://mingent.org/
+  - 链接: https://www.dailycanvasproject.com/
 
-- **GlycoPezil – Daily Wellness and Blood Sugar Support**
+- **Show HN: Handoff – Claude Code writes its own handoff before auto-compaction**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://open.spotify.com/episode/4rIzBEWJPkLysPuY0E3vD7
+  - 链接: https://github.com/salmanzafar949/claude-code-handoff
+
+- **AI Agent Traffic to Surge 150x This Cyber Week, Driven Mostly by Meta Muse**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.adweek.com/commerce/ai-agent-traffic-to-surge-150x-this-cyber-week-driven-mostly-by-meta-muse/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 4 次
-- **LLM**: 出现 3 次
-- **Gemini**: 出现 1 次
+- **model**: 出现 2 次
+- **LLM**: 出现 1 次
+- **training**: 出现 1 次
+- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Model Capacity and the Limits of Reconstruction Metrics in E...](http://arxiv.org/abs/2611.37317v1)
-- [MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Refe...](http://arxiv.org/abs/2611.37309v1)
-- [Unmix Drift: Component-Wise Drift Representation for Online ...](http://arxiv.org/abs/2611.37305v1)
+- [SelfGuard: Self-Supervised Deviation Modeling for Multi-Moda...](http://arxiv.org/abs/2611.41910v1)
+- [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guid...](http://arxiv.org/abs/2611.41908v1)
+- [When and Why Muon Wins: A Complexity-Theoretic Separation fr...](http://arxiv.org/abs/2611.41906v1)
 
 ### 热门项目
 
