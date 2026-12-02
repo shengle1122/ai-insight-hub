@@ -1,38 +1,41 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月01日 14:06
+**生成时间**: 2026年12月02日 19:57
 
 ---
 
 ## 🎯 核心动态
 
-- **Show HN: Daily Canvas Project – one shared canvas that resets every day**
+- **Three models failed my test the same way, and it was my fault**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.dailycanvasproject.com/
+  - 链接: https://satchelhamilton.com/writing/three-models-same-wrong-key
 
-- **Show HN: Handoff – Claude Code writes its own handoff before auto-compaction**
+- **Who owns Britain's grid batteries?**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/salmanzafar949/claude-code-handoff
+  - 链接: https://a115.co.uk/batteries/owners/
 
-- **AI Agent Traffic to Surge 150x This Cyber Week, Driven Mostly by Meta Muse**
+- **General Magic: The story of a bunch of geniuses with zero constraints [video]**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.adweek.com/commerce/ai-agent-traffic-to-surge-150x-this-cyber-week-driven-mostly-by-meta-muse/
+  - 链接: https://www.youtube.com/watch?v=JQymn5flcek
+
+- **20s keystroke-biometric kill-switch for AI agents**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://claude.ai/artifact/B2dK9UtdBm5rQq72wHcqen
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 2 次
-- **LLM**: 出现 1 次
+- **model**: 出现 3 次
+- **LLM**: 出现 2 次
 - **training**: 出现 1 次
-- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [SelfGuard: Self-Supervised Deviation Modeling for Multi-Moda...](http://arxiv.org/abs/2611.41910v1)
-- [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guid...](http://arxiv.org/abs/2611.41908v1)
-- [When and Why Muon Wins: A Complexity-Theoretic Separation fr...](http://arxiv.org/abs/2611.41906v1)
+- [Knowing Where Is Not Enough: Evaluating Multimodal Evidence ...](http://arxiv.org/abs/2612.02456v1)
+- [Sequence-Level Score Centering Stabilizes Off-Policy LLM Rei...](http://arxiv.org/abs/2612.02448v1)
+- [WASD: Writing Agents Steer Dreams...](http://arxiv.org/abs/2612.02446v1)
 
 ### 热门项目
 
