@@ -1,43 +1,44 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月03日 23:36
+**生成时间**: 2026年12月04日 12:51
 
 ---
 
 ## 🎯 核心动态
 
-- **AI is upending everything we knew about data security**
-  - 来源: Hacker News | 热度: 6分
-  - 链接: https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security
+- **Raku AI-Agent Skill**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/
 
-- **Ped-Bench: Best AI agent scores 39% on real engineering design tasks**
-  - 来源: Hacker News | 热度: 3分
-  - 链接: https://www.pedbench.com
-
-- **Where Cities Flood Isn't Always Where the Rain Falls**
+- **AWS research: AI systems are the fastest-growing target for threat actors**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://theconversation.com/where-cities-flood-isnt-always-where-the-rain-falls-297145
+  - 链接: https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence
 
-- **PS5-mvfg: Frame generation injected into PS5 games on a jailbroken PS5 Pro**
+- **Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/Swordpdf/ps5-mvfg
+  - 链接: https://tangled.org/kaeden.codes/airband
 
-- **AI Brain Fry: What worked for me**
+- **The journey of a fast accessible web app: 25 years of traintimes.org.uk**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://namirsab.dev/blog/ai-brain-fry-what-worked-for-me/
+  - 链接: https://www.youtube.com/watch?v=4S0RLnOtqN4
+
+- **Abundance and equality without teaching AI human values. 12 pages**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://github.com/WhitePhoenixDev/Least-Wrong-AI
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 1 次
+- **model**: 出现 5 次
+- **training**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [EgoCo: From Egocentric Perception to Object-Centric Collabor...](http://arxiv.org/abs/2612.04361v1)
-- [Grounded Policy Learning for Computer Use Agents...](http://arxiv.org/abs/2612.04357v1)
-- [FLIP: Fast and Accurate Global Lipschitz Estimation for Larg...](http://arxiv.org/abs/2612.04353v1)
+- [Agentic Geometric Perception...](http://arxiv.org/abs/2612.06322v1)
+- [Linear? Representation? Hypothesis?...](http://arxiv.org/abs/2612.06321v1)
+- [Learning to Learn Experiential Knowledge...](http://arxiv.org/abs/2612.06319v1)
 
 ### 热门项目
 
