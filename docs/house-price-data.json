@@ -1,355 +1,355 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "cities": {
     "hangzhou": {
       "name": "杭州",
       "tier": "新一线",
-      "avg_price": 32266.0,
+      "avg_price": 31514.0,
       "unit": "元/平方米",
-      "month_change_pct": 1.3,
+      "month_change_pct": -1.44,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 32425.0,
-          "change_pct": 0.19
-        },
-        {
-          "date": "2026-11-26",
-          "price": 32272.0,
-          "change_pct": -0.47
-        },
-        {
           "date": "2026-11-27",
-          "price": 32163.0,
-          "change_pct": -0.34
+          "price": 31420.0,
+          "change_pct": -0.29
         },
         {
           "date": "2026-11-28",
-          "price": 32121.0,
-          "change_pct": -0.13
+          "price": 31459.0,
+          "change_pct": 0.13
         },
         {
           "date": "2026-11-29",
-          "price": 32247.0,
-          "change_pct": 0.39
+          "price": 31421.0,
+          "change_pct": -0.12
         },
         {
           "date": "2026-11-30",
-          "price": 32226.0,
-          "change_pct": -0.06
+          "price": 31329.0,
+          "change_pct": -0.29
         },
         {
           "date": "2026-12-01",
-          "price": 32266.0,
-          "change_pct": 0.12
+          "price": 31387.0,
+          "change_pct": 0.19
+        },
+        {
+          "date": "2026-12-02",
+          "price": 31394.0,
+          "change_pct": 0.02
+        },
+        {
+          "date": "2026-12-03",
+          "price": 31514.0,
+          "change_pct": 0.38
         }
       ]
     },
     "shanghai": {
       "name": "上海",
       "tier": "一线",
-      "avg_price": 68060.0,
+      "avg_price": 67917.0,
       "unit": "元/平方米",
-      "month_change_pct": 0.02,
+      "month_change_pct": 0.32,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 68920.0,
-          "change_pct": 0.38
-        },
-        {
-          "date": "2026-11-26",
-          "price": 68960.0,
-          "change_pct": 0.06
-        },
-        {
           "date": "2026-11-27",
-          "price": 68788.0,
-          "change_pct": -0.25
+          "price": 68395.0,
+          "change_pct": 0.2
         },
         {
           "date": "2026-11-28",
-          "price": 68448.0,
-          "change_pct": -0.5
+          "price": 68228.0,
+          "change_pct": -0.24
         },
         {
           "date": "2026-11-29",
-          "price": 68139.0,
-          "change_pct": -0.45
+          "price": 68442.0,
+          "change_pct": 0.31
         },
         {
           "date": "2026-11-30",
-          "price": 67987.0,
-          "change_pct": -0.22
+          "price": 68493.0,
+          "change_pct": 0.07
         },
         {
           "date": "2026-12-01",
-          "price": 68060.0,
-          "change_pct": 0.11
+          "price": 68466.0,
+          "change_pct": -0.04
+        },
+        {
+          "date": "2026-12-02",
+          "price": 68229.0,
+          "change_pct": -0.35
+        },
+        {
+          "date": "2026-12-03",
+          "price": 67917.0,
+          "change_pct": -0.46
         }
       ]
     },
     "beijing": {
       "name": "北京",
       "tier": "一线",
-      "avg_price": 66180.0,
+      "avg_price": 64626.0,
       "unit": "元/平方米",
-      "month_change_pct": 2.12,
+      "month_change_pct": -0.25,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 66343.0,
-          "change_pct": 0.29
-        },
-        {
-          "date": "2026-11-26",
-          "price": 66203.0,
-          "change_pct": -0.21
-        },
-        {
           "date": "2026-11-27",
-          "price": 66240.0,
-          "change_pct": 0.06
+          "price": 64194.0,
+          "change_pct": 0.46
         },
         {
           "date": "2026-11-28",
-          "price": 66101.0,
-          "change_pct": -0.21
+          "price": 64167.0,
+          "change_pct": -0.04
         },
         {
           "date": "2026-11-29",
-          "price": 65895.0,
-          "change_pct": -0.31
+          "price": 64340.0,
+          "change_pct": 0.27
         },
         {
           "date": "2026-11-30",
-          "price": 66054.0,
-          "change_pct": 0.24
+          "price": 64576.0,
+          "change_pct": 0.37
         },
         {
           "date": "2026-12-01",
-          "price": 66180.0,
-          "change_pct": 0.19
+          "price": 64644.0,
+          "change_pct": 0.11
+        },
+        {
+          "date": "2026-12-02",
+          "price": 64917.0,
+          "change_pct": 0.42
+        },
+        {
+          "date": "2026-12-03",
+          "price": 64626.0,
+          "change_pct": -0.45
         }
       ]
     },
     "shenzhen": {
       "name": "深圳",
       "tier": "一线",
-      "avg_price": 58822.0,
+      "avg_price": 58696.0,
       "unit": "元/平方米",
-      "month_change_pct": 1.12,
+      "month_change_pct": 1.02,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 58605.0,
-          "change_pct": 0.1
-        },
-        {
-          "date": "2026-11-26",
-          "price": 58854.0,
-          "change_pct": 0.43
-        },
-        {
           "date": "2026-11-27",
-          "price": 58678.0,
-          "change_pct": -0.3
+          "price": 58167.0,
+          "change_pct": 0.32
         },
         {
           "date": "2026-11-28",
-          "price": 58841.0,
-          "change_pct": 0.28
+          "price": 58446.0,
+          "change_pct": 0.48
         },
         {
           "date": "2026-11-29",
-          "price": 58736.0,
-          "change_pct": -0.18
+          "price": 58585.0,
+          "change_pct": 0.24
         },
         {
           "date": "2026-11-30",
-          "price": 58552.0,
-          "change_pct": -0.31
+          "price": 58705.0,
+          "change_pct": 0.2
         },
         {
           "date": "2026-12-01",
-          "price": 58822.0,
-          "change_pct": 0.46
+          "price": 58766.0,
+          "change_pct": 0.1
+        },
+        {
+          "date": "2026-12-02",
+          "price": 58684.0,
+          "change_pct": -0.14
+        },
+        {
+          "date": "2026-12-03",
+          "price": 58696.0,
+          "change_pct": 0.02
         }
       ]
     },
     "guangzhou": {
       "name": "广州",
       "tier": "一线",
-      "avg_price": 38895.0,
+      "avg_price": 38419.0,
       "unit": "元/平方米",
-      "month_change_pct": 1.95,
+      "month_change_pct": 1.17,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 38950.0,
-          "change_pct": -0.37
-        },
-        {
-          "date": "2026-11-26",
-          "price": 39128.0,
-          "change_pct": 0.46
-        },
-        {
           "date": "2026-11-27",
-          "price": 39020.0,
-          "change_pct": -0.27
+          "price": 38838.0,
+          "change_pct": 0.32
         },
         {
           "date": "2026-11-28",
-          "price": 38901.0,
-          "change_pct": -0.31
+          "price": 38795.0,
+          "change_pct": -0.11
         },
         {
           "date": "2026-11-29",
-          "price": 39066.0,
-          "change_pct": 0.42
+          "price": 38773.0,
+          "change_pct": -0.06
         },
         {
           "date": "2026-11-30",
-          "price": 39068.0,
-          "change_pct": 0.01
+          "price": 38688.0,
+          "change_pct": -0.22
         },
         {
           "date": "2026-12-01",
-          "price": 38895.0,
-          "change_pct": -0.44
+          "price": 38605.0,
+          "change_pct": -0.22
+        },
+        {
+          "date": "2026-12-02",
+          "price": 38457.0,
+          "change_pct": -0.38
+        },
+        {
+          "date": "2026-12-03",
+          "price": 38419.0,
+          "change_pct": -0.1
         }
       ]
     },
     "chengdu": {
       "name": "成都",
       "tier": "新一线",
-      "avg_price": 18227.0,
+      "avg_price": 18169.0,
       "unit": "元/平方米",
-      "month_change_pct": 0.77,
+      "month_change_pct": 0.97,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 18449.0,
-          "change_pct": 0.1
-        },
-        {
-          "date": "2026-11-26",
-          "price": 18369.0,
-          "change_pct": -0.43
-        },
-        {
           "date": "2026-11-27",
-          "price": 18425.0,
-          "change_pct": 0.3
+          "price": 18165.0,
+          "change_pct": 0.06
         },
         {
           "date": "2026-11-28",
-          "price": 18354.0,
-          "change_pct": -0.38
+          "price": 18130.0,
+          "change_pct": -0.19
         },
         {
           "date": "2026-11-29",
-          "price": 18294.0,
-          "change_pct": -0.33
+          "price": 18117.0,
+          "change_pct": -0.07
         },
         {
           "date": "2026-11-30",
-          "price": 18233.0,
-          "change_pct": -0.33
+          "price": 18160.0,
+          "change_pct": 0.24
         },
         {
           "date": "2026-12-01",
-          "price": 18227.0,
-          "change_pct": -0.03
+          "price": 18111.0,
+          "change_pct": -0.27
+        },
+        {
+          "date": "2026-12-02",
+          "price": 18161.0,
+          "change_pct": 0.28
+        },
+        {
+          "date": "2026-12-03",
+          "price": 18169.0,
+          "change_pct": 0.04
         }
       ]
     },
     "wuhan": {
       "name": "武汉",
       "tier": "新一线",
-      "avg_price": 16999.0,
+      "avg_price": 16616.0,
       "unit": "元/平方米",
-      "month_change_pct": 0.15,
+      "month_change_pct": -1.94,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 16941.0,
-          "change_pct": -0.22
-        },
-        {
-          "date": "2026-11-26",
-          "price": 16990.0,
-          "change_pct": 0.29
-        },
-        {
           "date": "2026-11-27",
-          "price": 16981.0,
-          "change_pct": -0.05
+          "price": 16755.0,
+          "change_pct": 0.19
         },
         {
           "date": "2026-11-28",
-          "price": 16943.0,
-          "change_pct": -0.22
+          "price": 16829.0,
+          "change_pct": 0.44
         },
         {
           "date": "2026-11-29",
-          "price": 16999.0,
-          "change_pct": 0.33
+          "price": 16769.0,
+          "change_pct": -0.36
         },
         {
           "date": "2026-11-30",
-          "price": 16956.0,
-          "change_pct": -0.25
+          "price": 16801.0,
+          "change_pct": 0.19
         },
         {
           "date": "2026-12-01",
-          "price": 16999.0,
-          "change_pct": 0.26
+          "price": 16738.0,
+          "change_pct": -0.38
+        },
+        {
+          "date": "2026-12-02",
+          "price": 16677.0,
+          "change_pct": -0.36
+        },
+        {
+          "date": "2026-12-03",
+          "price": 16616.0,
+          "change_pct": -0.36
         }
       ]
     },
     "nanjing": {
       "name": "南京",
       "tier": "新一线",
-      "avg_price": 28978.0,
+      "avg_price": 27323.0,
       "unit": "元/平方米",
-      "month_change_pct": 3.15,
+      "month_change_pct": -2.42,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 28880.0,
-          "change_pct": -0.32
-        },
-        {
-          "date": "2026-11-26",
-          "price": 28872.0,
-          "change_pct": -0.03
-        },
-        {
           "date": "2026-11-27",
-          "price": 28972.0,
-          "change_pct": 0.35
+          "price": 27467.0,
+          "change_pct": -0.21
         },
         {
           "date": "2026-11-28",
-          "price": 28894.0,
-          "change_pct": -0.27
+          "price": 27377.0,
+          "change_pct": -0.33
         },
         {
           "date": "2026-11-29",
-          "price": 28753.0,
-          "change_pct": -0.49
+          "price": 27326.0,
+          "change_pct": -0.18
         },
         {
           "date": "2026-11-30",
-          "price": 28853.0,
-          "change_pct": 0.35
+          "price": 27233.0,
+          "change_pct": -0.34
         },
         {
           "date": "2026-12-01",
-          "price": 28978.0,
-          "change_pct": 0.44
+          "price": 27224.0,
+          "change_pct": -0.03
+        },
+        {
+          "date": "2026-12-02",
+          "price": 27210.0,
+          "change_pct": -0.05
+        },
+        {
+          "date": "2026-12-03",
+          "price": 27323.0,
+          "change_pct": 0.41
         }
       ]
     }
@@ -357,345 +357,345 @@
   "hangzhou_detail": {
     "gongshu": {
       "name": "拱墅区",
-      "avg_price": 38195.0,
+      "avg_price": 37739.0,
       "unit": "元/平方米",
-      "month_change_pct": 2.75,
+      "month_change_pct": 3.32,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 37807.0,
-          "change_pct": 0.79
-        },
-        {
-          "date": "2026-11-26",
-          "price": 38062.0,
-          "change_pct": 0.68
-        },
-        {
           "date": "2026-11-27",
-          "price": 38067.0,
-          "change_pct": 0.01
+          "price": 37852.0,
+          "change_pct": 0.73
         },
         {
           "date": "2026-11-28",
-          "price": 38279.0,
-          "change_pct": 0.56
+          "price": 37858.0,
+          "change_pct": 0.02
         },
         {
           "date": "2026-11-29",
-          "price": 38289.0,
-          "change_pct": 0.03
+          "price": 37725.0,
+          "change_pct": -0.35
         },
         {
           "date": "2026-11-30",
-          "price": 38170.0,
-          "change_pct": -0.31
+          "price": 38001.0,
+          "change_pct": 0.73
         },
         {
           "date": "2026-12-01",
-          "price": 38195.0,
-          "change_pct": 0.07
+          "price": 37954.0,
+          "change_pct": -0.12
+        },
+        {
+          "date": "2026-12-02",
+          "price": 37956.0,
+          "change_pct": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 37739.0,
+          "change_pct": -0.57
         }
       ]
     },
     "shangcheng": {
       "name": "上城区",
-      "avg_price": 39000.0,
+      "avg_price": 36850.0,
       "unit": "元/平方米",
-      "month_change_pct": 1.13,
+      "month_change_pct": -1.91,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 38825.0,
-          "change_pct": 0.5
-        },
-        {
-          "date": "2026-11-26",
-          "price": 38563.0,
-          "change_pct": -0.67
-        },
-        {
           "date": "2026-11-27",
-          "price": 38467.0,
-          "change_pct": -0.25
+          "price": 36434.0,
+          "change_pct": 0.39
         },
         {
           "date": "2026-11-28",
-          "price": 38712.0,
-          "change_pct": 0.64
+          "price": 36352.0,
+          "change_pct": -0.22
         },
         {
           "date": "2026-11-29",
-          "price": 38735.0,
-          "change_pct": 0.06
+          "price": 36449.0,
+          "change_pct": 0.27
         },
         {
           "date": "2026-11-30",
-          "price": 38949.0,
-          "change_pct": 0.55
+          "price": 36737.0,
+          "change_pct": 0.79
         },
         {
           "date": "2026-12-01",
-          "price": 39000.0,
+          "price": 36787.0,
           "change_pct": 0.13
+        },
+        {
+          "date": "2026-12-02",
+          "price": 37000.0,
+          "change_pct": 0.58
+        },
+        {
+          "date": "2026-12-03",
+          "price": 36850.0,
+          "change_pct": -0.41
         }
       ]
     },
     "xihu": {
       "name": "西湖区",
-      "avg_price": 39396.0,
+      "avg_price": 38864.0,
       "unit": "元/平方米",
-      "month_change_pct": -3.09,
+      "month_change_pct": -0.9,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 38613.0,
-          "change_pct": -0.27
-        },
-        {
-          "date": "2026-11-26",
-          "price": 38725.0,
-          "change_pct": 0.29
-        },
-        {
           "date": "2026-11-27",
-          "price": 38774.0,
-          "change_pct": 0.13
+          "price": 39702.0,
+          "change_pct": -0.57
         },
         {
           "date": "2026-11-28",
-          "price": 38956.0,
-          "change_pct": 0.47
+          "price": 39536.0,
+          "change_pct": -0.42
         },
         {
           "date": "2026-11-29",
-          "price": 39182.0,
-          "change_pct": 0.58
+          "price": 39222.0,
+          "change_pct": -0.79
         },
         {
           "date": "2026-11-30",
-          "price": 39126.0,
-          "change_pct": -0.14
+          "price": 39424.0,
+          "change_pct": 0.51
         },
         {
           "date": "2026-12-01",
-          "price": 39396.0,
-          "change_pct": 0.69
+          "price": 39137.0,
+          "change_pct": -0.73
+        },
+        {
+          "date": "2026-12-02",
+          "price": 38967.0,
+          "change_pct": -0.43
+        },
+        {
+          "date": "2026-12-03",
+          "price": 38864.0,
+          "change_pct": -0.26
         }
       ]
     },
     "binjiang": {
       "name": "滨江区",
-      "avg_price": 41246.0,
+      "avg_price": 41889.0,
       "unit": "元/平方米",
-      "month_change_pct": -0.94,
+      "month_change_pct": 2.19,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 41725.0,
-          "change_pct": 0.72
-        },
-        {
-          "date": "2026-11-26",
-          "price": 41428.0,
-          "change_pct": -0.71
-        },
-        {
           "date": "2026-11-27",
-          "price": 41182.0,
-          "change_pct": -0.59
+          "price": 41350.0,
+          "change_pct": -0.5
         },
         {
           "date": "2026-11-28",
-          "price": 41302.0,
-          "change_pct": 0.29
+          "price": 41548.0,
+          "change_pct": 0.48
         },
         {
           "date": "2026-11-29",
-          "price": 41181.0,
-          "change_pct": -0.29
+          "price": 41388.0,
+          "change_pct": -0.39
         },
         {
           "date": "2026-11-30",
-          "price": 41181.0,
-          "change_pct": -0.0
+          "price": 41624.0,
+          "change_pct": 0.57
         },
         {
           "date": "2026-12-01",
-          "price": 41246.0,
-          "change_pct": 0.16
+          "price": 41680.0,
+          "change_pct": 0.14
+        },
+        {
+          "date": "2026-12-02",
+          "price": 41585.0,
+          "change_pct": -0.23
+        },
+        {
+          "date": "2026-12-03",
+          "price": 41889.0,
+          "change_pct": 0.73
         }
       ]
     },
     "xiacheng": {
       "name": "下城区",
-      "avg_price": 35324.0,
+      "avg_price": 33411.0,
       "unit": "元/平方米",
-      "month_change_pct": 0.03,
+      "month_change_pct": -3.62,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 34656.0,
-          "change_pct": 0.56
-        },
-        {
-          "date": "2026-11-26",
-          "price": 34737.0,
-          "change_pct": 0.23
-        },
-        {
           "date": "2026-11-27",
-          "price": 35009.0,
-          "change_pct": 0.78
+          "price": 33269.0,
+          "change_pct": 0.75
         },
         {
           "date": "2026-11-28",
-          "price": 35151.0,
-          "change_pct": 0.41
+          "price": 33484.0,
+          "change_pct": 0.65
         },
         {
           "date": "2026-11-29",
-          "price": 35202.0,
-          "change_pct": 0.15
+          "price": 33371.0,
+          "change_pct": -0.34
         },
         {
           "date": "2026-11-30",
-          "price": 35059.0,
-          "change_pct": -0.41
+          "price": 33534.0,
+          "change_pct": 0.49
         },
         {
           "date": "2026-12-01",
-          "price": 35324.0,
-          "change_pct": 0.76
+          "price": 33320.0,
+          "change_pct": -0.64
+        },
+        {
+          "date": "2026-12-02",
+          "price": 33369.0,
+          "change_pct": 0.15
+        },
+        {
+          "date": "2026-12-03",
+          "price": 33411.0,
+          "change_pct": 0.13
         }
       ]
     },
     "jianggan": {
       "name": "江干区",
-      "avg_price": 33629.0,
+      "avg_price": 31849.0,
       "unit": "元/平方米",
-      "month_change_pct": -1.47,
+      "month_change_pct": -3.75,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 33655.0,
-          "change_pct": -0.72
-        },
-        {
-          "date": "2026-11-26",
-          "price": 33634.0,
-          "change_pct": -0.06
-        },
-        {
           "date": "2026-11-27",
-          "price": 33616.0,
-          "change_pct": -0.05
+          "price": 32324.0,
+          "change_pct": -0.15
         },
         {
           "date": "2026-11-28",
-          "price": 33737.0,
-          "change_pct": 0.36
+          "price": 32246.0,
+          "change_pct": -0.24
         },
         {
           "date": "2026-11-29",
-          "price": 33852.0,
-          "change_pct": 0.34
+          "price": 32272.0,
+          "change_pct": 0.08
         },
         {
           "date": "2026-11-30",
-          "price": 33794.0,
-          "change_pct": -0.17
+          "price": 32036.0,
+          "change_pct": -0.73
         },
         {
           "date": "2026-12-01",
-          "price": 33629.0,
-          "change_pct": -0.49
+          "price": 32071.0,
+          "change_pct": 0.11
+        },
+        {
+          "date": "2026-12-02",
+          "price": 31867.0,
+          "change_pct": -0.64
+        },
+        {
+          "date": "2026-12-03",
+          "price": 31849.0,
+          "change_pct": -0.06
         }
       ]
     },
     "xiaoshan": {
       "name": "萧山区",
-      "avg_price": 24066.0,
+      "avg_price": 23485.0,
       "unit": "元/平方米",
-      "month_change_pct": 0.06,
+      "month_change_pct": -0.87,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 23971.0,
-          "change_pct": -0.62
-        },
-        {
-          "date": "2026-11-26",
-          "price": 23815.0,
-          "change_pct": -0.65
-        },
-        {
           "date": "2026-11-27",
-          "price": 23820.0,
-          "change_pct": 0.02
+          "price": 23269.0,
+          "change_pct": -0.42
         },
         {
           "date": "2026-11-28",
-          "price": 23853.0,
-          "change_pct": 0.14
+          "price": 23434.0,
+          "change_pct": 0.71
         },
         {
           "date": "2026-11-29",
-          "price": 23967.0,
-          "change_pct": 0.48
+          "price": 23262.0,
+          "change_pct": -0.73
         },
         {
           "date": "2026-11-30",
-          "price": 24111.0,
-          "change_pct": 0.6
+          "price": 23428.0,
+          "change_pct": 0.71
         },
         {
           "date": "2026-12-01",
-          "price": 24066.0,
-          "change_pct": -0.19
+          "price": 23569.0,
+          "change_pct": 0.6
+        },
+        {
+          "date": "2026-12-02",
+          "price": 23507.0,
+          "change_pct": -0.26
+        },
+        {
+          "date": "2026-12-03",
+          "price": 23485.0,
+          "change_pct": -0.1
         }
       ]
     },
     "yuhang": {
       "name": "余杭区",
-      "avg_price": 27481.0,
+      "avg_price": 24969.0,
       "unit": "元/平方米",
-      "month_change_pct": -0.48,
+      "month_change_pct": -6.11,
       "trend": [
         {
-          "date": "2026-11-25",
-          "price": 27443.0,
-          "change_pct": -0.21
-        },
-        {
-          "date": "2026-11-26",
-          "price": 27509.0,
-          "change_pct": 0.24
-        },
-        {
           "date": "2026-11-27",
-          "price": 27390.0,
-          "change_pct": -0.43
+          "price": 25210.0,
+          "change_pct": -0.67
         },
         {
           "date": "2026-11-28",
-          "price": 27384.0,
-          "change_pct": -0.02
+          "price": 25254.0,
+          "change_pct": 0.17
         },
         {
           "date": "2026-11-29",
-          "price": 27528.0,
-          "change_pct": 0.53
+          "price": 25078.0,
+          "change_pct": -0.7
         },
         {
           "date": "2026-11-30",
-          "price": 27452.0,
-          "change_pct": -0.27
+          "price": 25211.0,
+          "change_pct": 0.53
         },
         {
           "date": "2026-12-01",
-          "price": 27481.0,
-          "change_pct": 0.11
+          "price": 25143.0,
+          "change_pct": -0.27
+        },
+        {
+          "date": "2026-12-02",
+          "price": 25124.0,
+          "change_pct": -0.07
+        },
+        {
+          "date": "2026-12-03",
+          "price": 24969.0,
+          "change_pct": -0.62
         }
       ]
     }
