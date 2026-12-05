@@ -1,36 +1,37 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月04日 12:51
+**生成时间**: 2026年12月05日 05:54
 
 ---
 
 ## 🎯 核心动态
 
-- **Raku AI-Agent Skill**
+- **OpenAI hasn't proved P=BQP**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/
+  - 链接: https://twitter.com/markchen90/status/2129032404861907422
 
-- **AWS research: AI systems are the fastest-growing target for threat actors**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence
+- **SF supe weighing limits on AI labs in indu. districts after new Anthropic lease**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/
 
-- **Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://tangled.org/kaeden.codes/airband
+- **Tailscale: Post-Quantum Cryptography**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://tailscale.com/docs/concepts/post-quantum-cryptography
 
-- **The journey of a fast accessible web app: 25 years of traintimes.org.uk**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.youtube.com/watch?v=4S0RLnOtqN4
+- **Show HN: Dani, a team of AI agents that works on your own computer**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://dani.danlab.dev
 
-- **Abundance and equality without teaching AI human values. 12 pages**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/WhitePhoenixDev/Least-Wrong-AI
+- **Commitment tuning: Training reasoning models without annotated rationales**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
 - **model**: 出现 5 次
-- **training**: 出现 1 次
+- **training**: 出现 2 次
+- **OpenAI**: 出现 1 次
 
 
 ## 🔍 值得关注
