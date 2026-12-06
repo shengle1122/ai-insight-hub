@@ -1,37 +1,32 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月05日 05:54
+**生成时间**: 2026年12月06日 05:41
 
 ---
 
 ## 🎯 核心动态
 
-- **OpenAI hasn't proved P=BQP**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://twitter.com/markchen90/status/2129032404861907422
+- **Anthropic Conquered Capitol Hill**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://ieapolicy.org/
 
-- **SF supe weighing limits on AI labs in indu. districts after new Anthropic lease**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/
+- **Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.phoronix.com/news/Vino-Driver-Redacted-Back
 
-- **Tailscale: Post-Quantum Cryptography**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://tailscale.com/docs/concepts/post-quantum-cryptography
+- **AI Software Factories Were a Mistake**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://tej.as/blog/ai-software-factories-were-a-mistake
 
-- **Show HN: Dani, a team of AI agents that works on your own computer**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://dani.danlab.dev
-
-- **Commitment tuning: Training reasoning models without annotated rationales**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/
+- **1k Issues, 500 PRs: Using AI to build a B2B app with no coding experience**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://mkpr.dev/notes/using-ai-to-build-a-b2b-app/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 5 次
-- **training**: 出现 2 次
-- **OpenAI**: 出现 1 次
+- **model**: 出现 4 次
+- **training**: 出现 1 次
 
 
 ## 🔍 值得关注
