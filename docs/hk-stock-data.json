@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "indices": {
     "HSI": {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "latest": 22272.52,
-      "change": -264.1,
-      "change_pct": -1.17,
+      "latest": 22266.78,
+      "change": -5.74,
+      "change_pct": -0.03,
       "history": [
         {
           "date": "2026-11-30",
@@ -27,15 +27,19 @@
         {
           "date": "2026-12-04",
           "close": 22272.52
+        },
+        {
+          "date": "2026-12-07",
+          "close": 22266.78
         }
       ]
     },
     "HSCEI": {
       "name": "恒生国企指数",
       "symbol": "^HSCE",
-      "latest": 7459.12,
-      "change": -73.26,
-      "change_pct": -0.97,
+      "latest": 7463.75,
+      "change": 4.63,
+      "change_pct": 0.06,
       "history": [
         {
           "date": "2026-11-30",
@@ -56,6 +60,10 @@
         {
           "date": "2026-12-04",
           "close": 7459.12
+        },
+        {
+          "date": "2026-12-07",
+          "close": 7463.75
         }
       ]
     }
@@ -63,90 +71,90 @@
   "stocks": {
     "0700.HK": {
       "name": "腾讯控股",
-      "latest": 334.4,
-      "change": -7.4,
-      "change_pct": -2.17,
+      "latest": 339.4,
+      "change": 5.0,
+      "change_pct": 1.5,
       "week_high": 359.8,
       "week_low": 334.2,
-      "volume": 24833868
+      "volume": 11489770
     },
     "9988.HK": {
       "name": "阿里巴巴-SW",
-      "latest": 83.75,
-      "change": -2.45,
-      "change_pct": -2.84,
+      "latest": 83.85,
+      "change": 0.1,
+      "change_pct": 0.12,
       "week_high": 89.3,
-      "week_low": 83.25,
-      "volume": 87304518
+      "week_low": 83.05,
+      "volume": 26366483
     },
     "3690.HK": {
       "name": "美团-W",
-      "latest": 63.95,
-      "change": -1.0,
-      "change_pct": -1.54,
+      "latest": 64.35,
+      "change": 0.4,
+      "change_pct": 0.63,
       "week_high": 69.9,
       "week_low": 63.0,
-      "volume": 52187273
+      "volume": 15242303
     },
     "1810.HK": {
       "name": "小米集团-W",
-      "latest": 24.02,
-      "change": -0.42,
-      "change_pct": -1.72,
+      "latest": 23.9,
+      "change": -0.12,
+      "change_pct": -0.5,
       "week_high": 27.7,
-      "week_low": 23.72,
-      "volume": 258593674
+      "week_low": 23.56,
+      "volume": 116698017
     },
     "2318.HK": {
       "name": "中国平安",
-      "latest": 51.45,
-      "change": -0.85,
-      "change_pct": -1.63,
+      "latest": 51.3,
+      "change": -0.15,
+      "change_pct": -0.29,
       "week_high": 54.45,
-      "week_low": 51.3,
-      "volume": 30484562
+      "week_low": 51.2,
+      "volume": 10204039
     },
     "1299.HK": {
       "name": "友邦保险",
-      "latest": 74.9,
-      "change": -0.65,
-      "change_pct": -0.86,
+      "latest": 74.7,
+      "change": -0.2,
+      "change_pct": -0.27,
       "week_high": 75.9,
       "week_low": 72.5,
-      "volume": 19585699
+      "volume": 9242804
     },
     "0005.HK": {
       "name": "汇丰控股",
-      "latest": 129.2,
-      "change": -3.0,
-      "change_pct": -2.27,
+      "latest": 127.6,
+      "change": -1.6,
+      "change_pct": -1.24,
       "week_high": 133.1,
-      "week_low": 128.1,
-      "volume": 24004316
+      "week_low": 127.2,
+      "volume": 9765082
     },
     "0883.HK": {
       "name": "中国海洋石油",
-      "latest": 21.14,
-      "change": -0.22,
-      "change_pct": -1.03,
+      "latest": 21.3,
+      "change": 0.16,
+      "change_pct": 0.76,
       "week_high": 21.76,
       "week_low": 21.08,
-      "volume": 44046811
+      "volume": 11721059
     }
   },
   "market_summary": {
-    "up_count": 0,
-    "down_count": 8,
+    "up_count": 4,
+    "down_count": 4,
     "flat_count": 0,
     "top_gainer": {
-      "symbol": "1299.HK",
-      "name": "友邦保险",
-      "change_pct": -0.86
+      "symbol": "0700.HK",
+      "name": "腾讯控股",
+      "change_pct": 1.5
     },
     "top_loser": {
-      "symbol": "9988.HK",
-      "name": "阿里巴巴-SW",
-      "change_pct": -2.84
+      "symbol": "0005.HK",
+      "name": "汇丰控股",
+      "change_pct": -1.24
     }
   },
   "charts": [
@@ -158,17 +166,19 @@
         "12-01",
         "12-02",
         "12-03",
-        "12-04"
+        "12-04",
+        "12-07"
       ],
       "values": [
         22902.43,
         22800.89,
         22663.35,
         22536.62,
-        22272.52
+        22272.52,
+        22266.78
       ],
-      "latest": 22272.52,
-      "change_pct": -1.17
+      "latest": 22266.78,
+      "change_pct": -0.03
     },
     {
       "code": "HSCEI",
@@ -178,17 +188,19 @@
         "12-01",
         "12-02",
         "12-03",
-        "12-04"
+        "12-04",
+        "12-07"
       ],
       "values": [
         7708.72,
         7676.59,
         7605.91,
         7532.38,
-        7459.12
+        7459.12,
+        7463.75
       ],
-      "latest": 7459.12,
-      "change_pct": -0.97
+      "latest": 7463.75,
+      "change_pct": 0.06
     }
   ]
 }
