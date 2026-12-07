@@ -1,40 +1,40 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月06日 05:41
+**生成时间**: 2026年12月07日 06:01
 
 ---
 
 ## 🎯 核心动态
 
-- **Anthropic Conquered Capitol Hill**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://ieapolicy.org/
+- **Vibe-coding startup Anything shutting down after raising $11M**
+  - 来源: Hacker News | 热度: 5分
+  - 链接: https://www.anything.com/docs/closure
 
-- **Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.phoronix.com/news/Vino-Driver-Redacted-Back
+- **Eric S. Raymond: Jensen Huang takedown was about open-source AI**
+  - 来源: Hacker News | 热度: 5分
+  - 链接: https://twitter.com/esrtweet/status/2129681978777600207
 
-- **AI Software Factories Were a Mistake**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://tej.as/blog/ai-software-factories-were-a-mistake
+- **Closing the CoE Loop: Post-Pruned Repair and Enhancement of a 50%-Pruned 35B Moe**
+  - 来源: Hacker News | 热度: 3分
+  - 链接: https://github.com/JThomas-CoE/College-of-Experts-AI/blob/main/WHITEPAPER_PPRET_December_2026.md
 
-- **1k Issues, 500 PRs: Using AI to build a B2B app with no coding experience**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://mkpr.dev/notes/using-ai-to-build-a-b2b-app/
+- **Hegseth is behind delays in sending critical weaponry to Ukraine, sources say**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://www.nbcnews.com/politics/national-security/hegseth-delays-sending-critical-weaponry-ukraine-sources-say-rcna612505
+
+- **Cairn: A proof-of-work chain with mandatory post-quantum signatures**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://github.com/tomascairn/cairn
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 4 次
-- **training**: 出现 1 次
+- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Agentic Geometric Perception...](http://arxiv.org/abs/2612.06322v1)
-- [Linear? Representation? Hypothesis?...](http://arxiv.org/abs/2612.06321v1)
-- [Learning to Learn Experiential Knowledge...](http://arxiv.org/abs/2612.06319v1)
 
 ### 热门项目
 
