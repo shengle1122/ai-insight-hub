@@ -1,43 +1,44 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月08日 09:42
+**生成时间**: 2026年12月09日 09:28
 
 ---
 
 ## 🎯 核心动态
 
-- **Britain's social media ban for under-16s to begin in May 2027**
-  - 来源: Hacker News | 热度: 4分
-  - 链接: https://www.msn.com/en-us/news/other/britains-sweeping-social-media-ban-for-under-16s-to-begin-in-may-2027/ar-AA2j5xL8
+- **Chat Control Fails Again**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://twitter.com/echo_pbreyer/status/2130578065306575101
 
-- **EU weighs allowing bosses to use employees' 'brain data'**
-  - 来源: Hacker News | 热度: 4分
-  - 链接: https://www.rapporteur.com/news/eu-weighs-allowing-bosses-to-use-workers-brain-data/
-
-- **Web Search on Amazon Bedrock Now Available for OpenAI GPT Models**
+- **Delusional, a skill that makes AI agents chase the impossible answer**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/
+  - 链接: https://github.com/amazadfar/delusional
 
-- **Show HN: Keyframes: Claude Code writes vertical explainer videos as code**
+- **Hackers can now strike in under three hours as AI speeds up attacks, FBI warns**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://getkeyframes.com/
+  - 链接: https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html
 
-- **Is SaaS dead? What 3,446 podcast episodes said**
+- **Solar-heated yak vests in Qinghai, or peak "embodied AI" [zh]**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.podengine.ai/stats/is-saas-dead
+  - 链接: http://www.qinghai.gov.cn/dmqh/system/2026/12/04/030113852.shtml
+
+- **Show HN: Skyportal – Open-source CLI that explains GPU server failures**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://github.com/SkyportalAi/skyportalai
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **OpenAI**: 出现 1 次
-- **model**: 出现 1 次
-- **GPT**: 出现 1 次
-- **Claude**: 出现 1 次
+- **model**: 出现 3 次
+- **LLM**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
+- [AmphionLive: An Open-Source Full-Duplex Voice Interaction Ag...](http://arxiv.org/abs/2612.13684v1)
+- [Program2Video: Visual Programs as a Unified Vocabulary for C...](http://arxiv.org/abs/2612.13678v1)
+- [OSCP: Ordered State-Change Prediction for Reinforcement Lear...](http://arxiv.org/abs/2612.13675v1)
 
 ### 热门项目
 
