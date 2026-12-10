@@ -1,44 +1,47 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月09日 09:28
+**生成时间**: 2026年12月10日 12:50
 
 ---
 
 ## 🎯 核心动态
 
-- **Chat Control Fails Again**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://twitter.com/echo_pbreyer/status/2130578065306575101
-
-- **Delusional, a skill that makes AI agents chase the impossible answer**
+- **OpenAI models including GPT-5 and O3 retire on Dec 11**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/amazadfar/delusional
+  - 链接: https://llmintel.ai/deadlines/2026-12-11
 
-- **Hackers can now strike in under three hours as AI speeds up attacks, FBI warns**
+- **Midjourney releases V9 image models**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html
+  - 链接: https://twitter.com/midjourney/status/2130759354194518145
 
-- **Solar-heated yak vests in Qinghai, or peak "embodied AI" [zh]**
+- **Finland Looks to Stake a Claim in Small Modular Reactors**
   - 来源: Hacker News | 热度: 1分
-  - 链接: http://www.qinghai.gov.cn/dmqh/system/2026/12/04/030113852.shtml
+  - 链接: https://spectrum.ieee.org/finland-small-modular-nuclear-reactors
 
-- **Show HN: Skyportal – Open-source CLI that explains GPU server failures**
+- **Show HN: Motion SDK – a 3D engine for AI agents, written in Rust**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/SkyportalAi/skyportalai
+  - 链接: https://motionsdk.dev
+
+- **Show HN: Hands-free PDF and ePub reader with AirPods on iOS**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://apps.apple.com/us/app/scrollpods-read-with-airpods/id6833418212
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 3 次
+- **model**: 出现 6 次
+- **training**: 出现 2 次
 - **LLM**: 出现 1 次
+- **OpenAI**: 出现 1 次
+- **GPT**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [AmphionLive: An Open-Source Full-Duplex Voice Interaction Ag...](http://arxiv.org/abs/2612.13684v1)
-- [Program2Video: Visual Programs as a Unified Vocabulary for C...](http://arxiv.org/abs/2612.13678v1)
-- [OSCP: Ordered State-Change Prediction for Reinforcement Lear...](http://arxiv.org/abs/2612.13675v1)
+- [Let's Fail Step by Step: Better Contrastive Distillation wit...](http://arxiv.org/abs/2612.15491v1)
+- [On the science of autonomous research and discovery I...](http://arxiv.org/abs/2612.15488v1)
+- [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Re...](http://arxiv.org/abs/2612.15487v1)
 
 ### 热门项目
 
