@@ -1,47 +1,37 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月10日 12:50
+**生成时间**: 2026年12月11日 13:33
 
 ---
 
 ## 🎯 核心动态
 
-- **OpenAI models including GPT-5 and O3 retire on Dec 11**
+- **Switzerland's first diffusion language model built for reasoning**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://llmintel.ai/deadlines/2026-12-11
+  - 链接: https://basil.rhinelab.ai/
 
-- **Midjourney releases V9 image models**
+- **Trying to classify AI‑coded websites at scale**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://twitter.com/midjourney/status/2130759354194518145
+  - 链接: https://theweb.report/articles/ai-classifier
 
-- **Finland Looks to Stake a Claim in Small Modular Reactors**
+- **Show HN: Sideledger – Per-turn receipt of what Claude Code changed outside Git**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://spectrum.ieee.org/finland-small-modular-nuclear-reactors
+  - 链接: https://github.com/sohaibt/sideledger
 
-- **Show HN: Motion SDK – a 3D engine for AI agents, written in Rust**
+- **AI scrapers getting past Anubis? Add JavaScript so they can mine crypto**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://motionsdk.dev
-
-- **Show HN: Hands-free PDF and ePub reader with AirPods on iOS**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://apps.apple.com/us/app/scrollpods-read-with-airpods/id6833418212
+  - 链接: https://gladeart.com/blog/mining-crypto-on-bots-in-my-digital-tar-pit-how-i-made-160-by-mining-crypto-using-ai-scrapers
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 6 次
-- **training**: 出现 2 次
-- **LLM**: 出现 1 次
-- **OpenAI**: 出现 1 次
-- **GPT**: 出现 1 次
+- **model**: 出现 1 次
+- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Let's Fail Step by Step: Better Contrastive Distillation wit...](http://arxiv.org/abs/2612.15491v1)
-- [On the science of autonomous research and discovery I...](http://arxiv.org/abs/2612.15488v1)
-- [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Re...](http://arxiv.org/abs/2612.15487v1)
 
 ### 热门项目
 
