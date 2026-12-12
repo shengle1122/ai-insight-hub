@@ -1,37 +1,43 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月11日 13:33
+**生成时间**: 2026年12月12日 13:34
 
 ---
 
 ## 🎯 核心动态
 
-- **Switzerland's first diffusion language model built for reasoning**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://basil.rhinelab.ai/
+- **One person authored 113 AI papers this year, 89 accepted to NeurIPS**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://www.theguardian.com/technology/2025/dec/06/ai-research-papers
 
-- **Trying to classify AI‑coded websites at scale**
+- **When people with eating disorders turn to AI chatbots, 'sick choices' can happen**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://theweb.report/articles/ai-classifier
+  - 链接: https://text.npr.org/nx-s1-6068150
 
-- **Show HN: Sideledger – Per-turn receipt of what Claude Code changed outside Git**
+- **Orvain UI – 600 React and Vue blocks, with an MCP server for AI tools**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/sohaibt/sideledger
+  - 链接: https://orvain.dev
 
-- **AI scrapers getting past Anubis? Add JavaScript so they can mine crypto**
+- **The Five Boxing Wizards Jump Quickly (open source AI writing detection)**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://gladeart.com/blog/mining-crypto-on-bots-in-my-digital-tar-pit-how-i-made-160-by-mining-crypto-using-ai-scrapers
+  - 链接: https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly
+
+- **Taiwan approves Qualcomm acquisition of eye-tracking firm Ganzin**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.taiwannews.com.tw/news/6485533
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 1 次
-- **Claude**: 出现 1 次
+- **model**: 出现 3 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
+- [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multim...](http://arxiv.org/abs/2612.17347v1)
+- [SoPhy: Physically Plausible Video Generation via Self-Distil...](http://arxiv.org/abs/2612.17344v1)
+- [Learning Electron Densities for Quantum-Informed Modeling of...](http://arxiv.org/abs/2612.17340v1)
 
 ### 热门项目
 
