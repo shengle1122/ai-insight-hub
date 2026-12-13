@@ -1,30 +1,22 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月12日 13:34
+**生成时间**: 2026年12月13日 11:31
 
 ---
 
 ## 🎯 核心动态
 
-- **One person authored 113 AI papers this year, 89 accepted to NeurIPS**
+- **All-uncensored-AI: Your own uncensored AI on your computer or phone. One**
+  - 来源: Hacker News | 热度: 3分
+  - 链接: https://github.com/51bodila/all-uncensored-ai
+
+- **Nyzro – Rust .nzo Archiver with Reed-Solomon Repair and Game VFS**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.theguardian.com/technology/2025/dec/06/ai-research-papers
+  - 链接: https://github.com/NyboTV/Nyzro
 
-- **When people with eating disorders turn to AI chatbots, 'sick choices' can happen**
+- **Spatially distributed air quality and impacts of data center electricity demand**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://text.npr.org/nx-s1-6068150
-
-- **Orvain UI – 600 React and Vue blocks, with an MCP server for AI tools**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://orvain.dev
-
-- **The Five Boxing Wizards Jump Quickly (open source AI writing detection)**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly
-
-- **Taiwan approves Qualcomm acquisition of eye-tracking firm Ganzin**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.taiwannews.com.tw/news/6485533
+  - 链接: https://iopscience.iop.org/article/10.1088/1748-9326/aebbd4
 
 ## 📊 技术趋势
 
