@@ -1,35 +1,39 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月13日 11:31
+**生成时间**: 2026年12月14日 12:18
 
 ---
 
 ## 🎯 核心动态
 
-- **All-uncensored-AI: Your own uncensored AI on your computer or phone. One**
-  - 来源: Hacker News | 热度: 3分
-  - 链接: https://github.com/51bodila/all-uncensored-ai
-
-- **Nyzro – Rust .nzo Archiver with Reed-Solomon Repair and Game VFS**
+- **Show HN: An inference control plane for Kubernetes**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://github.com/NyboTV/Nyzro
+  - 链接: https://kinference.ai
 
-- **Spatially distributed air quality and impacts of data center electricity demand**
+- **When will AI start improving itself recursively?**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://iopscience.iop.org/article/10.1088/1748-9326/aebbd4
+  - 链接: https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively
+
+- **Australian researchers create font to frustrate AI bots**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html
+
+- **Decoding base64 email attachments: a speed ranking of programming languages**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://lemire.me/blog/2026/11/20/decoding-base64-email-attachments/
+
+- **Ask HN: What are you teaching your kids to stay competitive in AI era?**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://news.ycombinator.com/item?id=50888605
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 3 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multim...](http://arxiv.org/abs/2612.17347v1)
-- [SoPhy: Physically Plausible Video Generation via Self-Distil...](http://arxiv.org/abs/2612.17344v1)
-- [Learning Electron Densities for Quantum-Informed Modeling of...](http://arxiv.org/abs/2612.17340v1)
 
 ### 热门项目
 
