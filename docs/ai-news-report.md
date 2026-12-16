@@ -1,40 +1,45 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月15日 18:10
+**生成时间**: 2026年12月16日 10:56
 
 ---
 
 ## 🎯 核心动态
 
-- **Surge in babies named Jason and Lucia main characters in GTA VI**
+- **Jensen Huang 'admits to more affairs with foreign nationals'**
+  - 来源: Hacker News | 热度: 6分
+  - 链接: https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports
+
+- **OpenReview Moves to Per-Submission Funding to Sustain and Strengthen Peer Review**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.dailymail.com/news/article-16370505/Surge-babies-Jason-Lucia-Grand-Theft-Auto-VI.html
+  - 链接: https://twitter.com/openreviewnet/status/2132897727738503568
 
-- **Show HN: Purr – review tool for AI generated code**
+- **Taxonomy of Open Source, AI and Agentic AI**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://github.com/tautvilas/purr
+  - 链接: https://openintelligence.foundation/open-source-ai-taxonomy/
 
-- **Has it become harder to think in a tech job b4 being told to use AI?**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://news.ycombinator.com/item?id=50908432
+- **Microsoft 365 SoftSeal and ADV260002: what to check on your domain**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://dmarcguard.io/blog/microsoft-365-softseal-adv260002/
 
-- **Forecasting Weather with Transformers**
+- **Show HN: 400M parameter decision model running in the browser**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers
+  - 链接: https://arc53.github.io/arc-decide/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
 - **model**: 出现 5 次
-- **LLM**: 出现 1 次
+- **training**: 出现 1 次
+- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [SuperSafe: Safe Humanoid Whole-Body Control via Constrained ...](http://arxiv.org/abs/2612.22962v1)
-- [Jacobian-Based versus Unscented Nonlinear Recursive Input-Re...](http://arxiv.org/abs/2612.22960v1)
-- [AtomHarness: Atomic-Level Harnessing for Efficient Agentic R...](http://arxiv.org/abs/2612.22959v1)
+- [ReSight: Agentic Tracking for Referring Video Object Segment...](http://arxiv.org/abs/2612.25148v1)
+- [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke...](http://arxiv.org/abs/2612.25144v1)
+- [SafeUMM: Safety Alignment of Unified Multimodal Models with ...](http://arxiv.org/abs/2612.25141v1)
 
 ### 热门项目
 
