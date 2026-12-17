@@ -1,45 +1,45 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月16日 10:56
+**生成时间**: 2026年12月17日 04:33
 
 ---
 
 ## 🎯 核心动态
 
-- **Jensen Huang 'admits to more affairs with foreign nationals'**
-  - 来源: Hacker News | 热度: 6分
-  - 链接: https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports
+- **So when AI generates 1M Oscar-worthy movies a day, what then?**
+  - 来源: Hacker News | 热度: 3分
+  - 链接: https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/
 
-- **OpenReview Moves to Per-Submission Funding to Sustain and Strengthen Peer Review**
+- **Condemn Alpöge and Anthropic's anti-scientific behavior**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://twitter.com/openreviewnet/status/2132897727738503568
+  - 链接: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/
 
-- **Taxonomy of Open Source, AI and Agentic AI**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://openintelligence.foundation/open-source-ai-taxonomy/
-
-- **Microsoft 365 SoftSeal and ADV260002: what to check on your domain**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://dmarcguard.io/blog/microsoft-365-softseal-adv260002/
-
-- **Show HN: 400M parameter decision model running in the browser**
+- **GPT-6.3 Astra can guess your phone password from a video**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://arc53.github.io/arc-decide/
+  - 链接: https://twitter.com/intelligence_ai/status/2132995321836052915
+
+- **Understanding ChatGPT and Codex shared usage limits**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits
+
+- **States Sue AI Developers over 'Increasingly Dangerous' Models**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 5 次
-- **training**: 出现 1 次
-- **Claude**: 出现 1 次
+- **model**: 出现 7 次
+- **GPT**: 出现 3 次
+- **LLM**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [ReSight: Agentic Tracking for Referring Video Object Segment...](http://arxiv.org/abs/2612.25148v1)
-- [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke...](http://arxiv.org/abs/2612.25144v1)
-- [SafeUMM: Safety Alignment of Unified Multimodal Models with ...](http://arxiv.org/abs/2612.25141v1)
+- [Can LLM Agents Design Real Machines? A Reference-Free Benchm...](http://arxiv.org/abs/2612.26367v1)
+- [Beyond Blind Operators: Large Language Models as Semantic Gu...](http://arxiv.org/abs/2612.26359v1)
+- [LingDT-Decision-Extract: Unified Multi-granularity Learning ...](http://arxiv.org/abs/2612.26357v1)
 
 ### 热门项目
 
