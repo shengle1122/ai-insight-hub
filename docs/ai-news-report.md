@@ -1,45 +1,46 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月17日 04:33
+**生成时间**: 2026年12月18日 03:50
 
 ---
 
 ## 🎯 核心动态
 
-- **So when AI generates 1M Oscar-worthy movies a day, what then?**
-  - 来源: Hacker News | 热度: 3分
-  - 链接: https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/
-
-- **Condemn Alpöge and Anthropic's anti-scientific behavior**
+- **Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/
+  - 链接: https://arxiv.org/abs/2611.29513
 
-- **GPT-6.3 Astra can guess your phone password from a video**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://twitter.com/intelligence_ai/status/2132995321836052915
+- **ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765
 
-- **Understanding ChatGPT and Codex shared usage limits**
+- **Banks Facing AI-Fueled Cyberattacks from State Actors**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits
+  - 链接: https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930
 
-- **States Sue AI Developers over 'Increasingly Dangerous' Models**
+- **Open Bot: AI Coworkers Ready for the Enterprise**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3
+  - 链接: https://open.bot
+
+- **British police halted Andrew Mountbatten-Windsor probe to protect royals, claim**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.couriermail.com.au/entertainment/celebrity-life/royals/british-police-halted-andrew-mountbattenwindsor-probe-to-protect-royals-virginia-giuffre-lawyer-claims/news-story/b33e4a148badb4222d6c0cfc003d8c00
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 7 次
-- **GPT**: 出现 3 次
-- **LLM**: 出现 1 次
+- **LLM**: 出现 2 次
+- **model**: 出现 1 次
+- **GPT**: 出现 1 次
+- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Can LLM Agents Design Real Machines? A Reference-Free Benchm...](http://arxiv.org/abs/2612.26367v1)
-- [Beyond Blind Operators: Large Language Models as Semantic Gu...](http://arxiv.org/abs/2612.26359v1)
-- [LingDT-Decision-Extract: Unified Multi-granularity Learning ...](http://arxiv.org/abs/2612.26357v1)
+- [DUET: Dual-Axis View Differentiation for Deep Graph Clusteri...](http://arxiv.org/abs/2612.28483v1)
+- [Merge Once, Then Distill: Rethinking When to Use Expert Weig...](http://arxiv.org/abs/2612.28478v1)
+- [PACE-Bench: Evaluating Large Language Models on Exercise Sci...](http://arxiv.org/abs/2612.28470v1)
 
 ### 热门项目
 
