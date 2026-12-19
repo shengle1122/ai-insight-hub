@@ -1,46 +1,39 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月18日 03:50
+**生成时间**: 2026年12月19日 03:45
 
 ---
 
 ## 🎯 核心动态
 
-- **Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://arxiv.org/abs/2611.29513
+- **Ask HN: How can one help improve open models?**
+  - 来源: Hacker News | 热度: 15分
+  - 链接: https://news.ycombinator.com/item?id=50960937
 
-- **ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765
+- **A naturalistic study of AI goal drift across real-world goals**
+  - 来源: Hacker News | 热度: 4分
+  - 链接: https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic
 
-- **Banks Facing AI-Fueled Cyberattacks from State Actors**
+- **"Birdbrain" Insult Proven Unfair as Crows Process Visual Data 2X Fast as Humans**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930
+  - 链接: https://www.dongascience.com/en/news/80898
 
-- **Open Bot: AI Coworkers Ready for the Enterprise**
+- **Show HN: Octet – a daily quiz where each of the eight rounds works differently**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://open.bot
-
-- **British police halted Andrew Mountbatten-Windsor probe to protect royals, claim**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.couriermail.com.au/entertainment/celebrity-life/royals/british-police-halted-andrew-mountbattenwindsor-probe-to-protect-royals-virginia-giuffre-lawyer-claims/news-story/b33e4a148badb4222d6c0cfc003d8c00
+  - 链接: https://playoctet.com/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **LLM**: 出现 2 次
-- **model**: 出现 1 次
-- **GPT**: 出现 1 次
-- **Claude**: 出现 1 次
+- **model**: 出现 4 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [DUET: Dual-Axis View Differentiation for Deep Graph Clusteri...](http://arxiv.org/abs/2612.28483v1)
-- [Merge Once, Then Distill: Rethinking When to Use Expert Weig...](http://arxiv.org/abs/2612.28478v1)
-- [PACE-Bench: Evaluating Large Language Models on Exercise Sci...](http://arxiv.org/abs/2612.28470v1)
+- [On Post-Hoc Dimensionality Reduction of Text Embeddings...](http://arxiv.org/abs/2612.29450v1)
+- [Self-Sparsifying Representations in Joint-Embedding Predicti...](http://arxiv.org/abs/2612.29447v1)
+- [Accelerating Video World Models at the Edge via Defect-Adapt...](http://arxiv.org/abs/2612.29444v1)
 
 ### 热门项目
 
