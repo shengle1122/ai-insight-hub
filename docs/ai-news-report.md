@@ -1,31 +1,27 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月19日 03:45
+**生成时间**: 2026年12月20日 03:32
 
 ---
 
 ## 🎯 核心动态
 
-- **Ask HN: How can one help improve open models?**
-  - 来源: Hacker News | 热度: 15分
-  - 链接: https://news.ycombinator.com/item?id=50960937
-
-- **A naturalistic study of AI goal drift across real-world goals**
-  - 来源: Hacker News | 热度: 4分
-  - 链接: https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic
-
-- **"Birdbrain" Insult Proven Unfair as Crows Process Visual Data 2X Fast as Humans**
+- **Show HN: AI Singularity Dashboard – A two-track CES bottleneck index**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.dongascience.com/en/news/80898
+  - 链接: https://dyz.io/en/singularity/
 
-- **Show HN: Octet – a daily quiz where each of the eight rounds works differently**
+- **Look at HN:Economic Mycelium Macro and supply-chain shock propagation(Rust/WASM)**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://playoctet.com/
+  - 链接: https://github.com/Nadyuksystems/The-Economic-Mycelium
+
+- **Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://tokenppr.com/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 4 次
+- **model**: 出现 3 次
 
 
 ## 🔍 值得关注
