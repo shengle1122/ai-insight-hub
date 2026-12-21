@@ -1,35 +1,44 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月20日 03:32
+**生成时间**: 2026年12月21日 03:51
 
 ---
 
 ## 🎯 核心动态
 
-- **Show HN: AI Singularity Dashboard – A two-track CES bottleneck index**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://dyz.io/en/singularity/
+- **Anthropic designed Rattle to prevent ML research**
+  - 来源: Hacker News | 热度: 46分
+  - 链接: https://twitter.com/macintogdev/status/2134722652149358923
 
-- **Look at HN:Economic Mycelium Macro and supply-chain shock propagation(Rust/WASM)**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/Nadyuksystems/The-Economic-Mycelium
+- **Anthropic committing petty theft on a mass scale**
+  - 来源: Hacker News | 热度: 3分
+  - 链接: https://twitter.com/taoeffect/status/2134845589531828677
 
-- **Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits**
+- **Schumer says putting guardrails on AI will top Democrats' agenda in new Congress**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/
+
+- **Show HN: Open-source guardrails for AI coding agents**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://tokenppr.com/
+  - 链接: https://github.com/sigmashakeinc/sigmashake
+
+- **Scalable satellite-connected rainfall monitoring across the remote Pilbara**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://myriota.com/news/lixia-satellite-rainfall-monitoring-pilbara/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
 - **model**: 出现 3 次
+- **LLM**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [On Post-Hoc Dimensionality Reduction of Text Embeddings...](http://arxiv.org/abs/2612.29450v1)
-- [Self-Sparsifying Representations in Joint-Embedding Predicti...](http://arxiv.org/abs/2612.29447v1)
-- [Accelerating Video World Models at the Edge via Defect-Adapt...](http://arxiv.org/abs/2612.29444v1)
+- [Retrieval-Augmented Modular Prompt Tuning for Low-Resource D...](http://arxiv.org/abs/2612.30538v1)
+- [Evaluating Cultural Knowledge and Reasoning in LLMs Through ...](http://arxiv.org/abs/2612.30536v1)
+- [When to KISS Machine Learning Goodbye? An Experimental Compa...](http://arxiv.org/abs/2612.30534v1)
 
 ### 热门项目
 
