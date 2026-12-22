@@ -1,44 +1,45 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月21日 03:51
+**生成时间**: 2026年12月22日 05:26
 
 ---
 
 ## 🎯 核心动态
 
-- **Anthropic designed Rattle to prevent ML research**
-  - 来源: Hacker News | 热度: 46分
-  - 链接: https://twitter.com/macintogdev/status/2134722652149358923
+- **Real AI Pushback Might Begin**
+  - 来源: Hacker News | 热度: 6分
+  - 链接: https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/
 
-- **Anthropic committing petty theft on a mass scale**
-  - 来源: Hacker News | 热度: 3分
-  - 链接: https://twitter.com/taoeffect/status/2134845589531828677
-
-- **Schumer says putting guardrails on AI will top Democrats' agenda in new Congress**
+- **Claude Opus 5.6 – Business Workfows – Detailed Test Report (Zapier)**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/
+  - 链接: https://zapier.com/benchmarks/claude-opus5_6-report
 
-- **Show HN: Open-source guardrails for AI coding agents**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/sigmashakeinc/sigmashake
+- **Deploying on merge queue proof instead of re-running CI on main**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://enaxia.com/blog/exact-sha-merge-queue-proof/
 
-- **Scalable satellite-connected rainfall monitoring across the remote Pilbara**
+- **Ask HN: Does Levent Alpoge not have un-guardrailed Claude?**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://myriota.com/news/lixia-satellite-rainfall-monitoring-pilbara/
+  - 链接: https://news.ycombinator.com/item?id=51002170
+
+- **Vimdaily: Practice Vim, Daily**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://vimdaily.vercel.app/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 3 次
-- **LLM**: 出现 1 次
+- **model**: 出现 4 次
+- **Claude**: 出现 2 次
+- **GPT**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Retrieval-Augmented Modular Prompt Tuning for Low-Resource D...](http://arxiv.org/abs/2612.30538v1)
-- [Evaluating Cultural Knowledge and Reasoning in LLMs Through ...](http://arxiv.org/abs/2612.30536v1)
-- [When to KISS Machine Learning Goodbye? An Experimental Compa...](http://arxiv.org/abs/2612.30534v1)
+- [A Graded Delegation Architecture for Agentic Commerce...](http://arxiv.org/abs/2612.31368v1)
+- [Stochastic Constraint Sampling for Energy-Based Constraint S...](http://arxiv.org/abs/2612.33108v1)
+- [DNPMorph: Direct Noise-Path Optimization for Smooth and Cons...](http://arxiv.org/abs/2612.33102v1)
 
 ### 热门项目
 
