@@ -1,45 +1,40 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月22日 05:26
+**生成时间**: 2026年12月23日 04:41
 
 ---
 
 ## 🎯 核心动态
 
-- **Real AI Pushback Might Begin**
-  - 来源: Hacker News | 热度: 6分
-  - 链接: https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/
+- **Can decoding dog DNA explain how genes influence personality?**
+  - 来源: Hacker News | 热度: 9分
+  - 链接: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality
 
-- **Claude Opus 5.6 – Business Workfows – Detailed Test Report (Zapier)**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://zapier.com/benchmarks/claude-opus5_6-report
-
-- **Deploying on merge queue proof instead of re-running CI on main**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://enaxia.com/blog/exact-sha-merge-queue-proof/
-
-- **Ask HN: Does Levent Alpoge not have un-guardrailed Claude?**
+- **Celluvia Formula – Daily Skin Health and Beauty Support**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://news.ycombinator.com/item?id=51002170
+  - 链接: https://forums.siliconera.com/threads/celluvia-formula-%E2%80%93-daily-skin-health-beauty-support.222334/
 
-- **Vimdaily: Practice Vim, Daily**
+- **Neurotamine Official Website – Brain Health and Memory Support**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://vimdaily.vercel.app/
+  - 链接: https://forums.siliconera.com/threads/neurotamine%E2%84%A2-official-website-%E2%80%93-brain-health-memory-support.222320/
+
+- **Usability complaints on Hacker News, Nov '26 edition**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://hackerfriction.org/editions/2026-11.html
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 4 次
-- **Claude**: 出现 2 次
-- **GPT**: 出现 1 次
+- **LLM**: 出现 1 次
+- **model**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [A Graded Delegation Architecture for Agentic Commerce...](http://arxiv.org/abs/2612.31368v1)
-- [Stochastic Constraint Sampling for Energy-Based Constraint S...](http://arxiv.org/abs/2612.33108v1)
-- [DNPMorph: Direct Noise-Path Optimization for Smooth and Cons...](http://arxiv.org/abs/2612.33102v1)
+- [Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI ...](http://arxiv.org/abs/2612.37199v1)
+- [HI-OPD: Hindsight-Informed On-Policy Distillation for Long-H...](http://arxiv.org/abs/2612.37194v1)
+- [Hybrid AI Platform for Automated Grading of Handwritten Math...](http://arxiv.org/abs/2612.37190v1)
 
 ### 热门项目
 
