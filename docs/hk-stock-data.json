@@ -1,17 +1,13 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "indices": {
     "HSI": {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "latest": 22712.01,
-      "change": 497.21,
-      "change_pct": 2.24,
+      "latest": 22623.14,
+      "change": 29.65,
+      "change_pct": 0.13,
       "history": [
-        {
-          "date": "2026-12-16",
-          "close": 21956.81
-        },
         {
           "date": "2026-12-17",
           "close": 21872.67
@@ -26,25 +22,25 @@
         },
         {
           "date": "2026-12-22",
-          "close": null
+          "close": 22230.68
         },
         {
           "date": "2026-12-23",
-          "close": 22712.01
+          "close": 22593.49
+        },
+        {
+          "date": "2026-12-24",
+          "close": 22623.14
         }
       ]
     },
     "HSCEI": {
       "name": "恒生国企指数",
       "symbol": "^HSCE",
-      "latest": 7744.93,
-      "change": 141.43,
-      "change_pct": 1.86,
+      "latest": 7719.32,
+      "change": 13.05,
+      "change_pct": 0.17,
       "history": [
-        {
-          "date": "2026-12-16",
-          "close": 7487.92
-        },
         {
           "date": "2026-12-17",
           "close": 7472.74
@@ -59,11 +55,15 @@
         },
         {
           "date": "2026-12-22",
-          "close": null
+          "close": 7581.03
         },
         {
           "date": "2026-12-23",
-          "close": 7744.93
+          "close": 7706.27
+        },
+        {
+          "date": "2026-12-24",
+          "close": 7719.32
         }
       ]
     }
@@ -71,90 +71,90 @@
   "stocks": {
     "0700.HK": {
       "name": "腾讯控股",
-      "latest": 361.6,
-      "change": 17.0,
-      "change_pct": 4.93,
+      "latest": 357.2,
+      "change": -3.4,
+      "change_pct": -0.94,
       "week_high": 368.0,
       "week_low": 337.6,
-      "volume": 24088621
+      "volume": 8882577
     },
     "9988.HK": {
       "name": "阿里巴巴-SW",
-      "latest": 84.7,
-      "change": 3.2,
-      "change_pct": 3.93,
+      "latest": 83.45,
+      "change": -0.4,
+      "change_pct": -0.48,
       "week_high": 85.6,
-      "week_low": 80.3,
-      "volume": 38567911
+      "week_low": 80.55,
+      "volume": 16733206
     },
     "3690.HK": {
       "name": "美团-W",
-      "latest": 71.0,
-      "change": 2.65,
-      "change_pct": 3.88,
+      "latest": 71.15,
+      "change": 0.2,
+      "change_pct": 0.28,
       "week_high": 72.45,
       "week_low": 66.5,
-      "volume": 25326129
+      "volume": 11312286
     },
     "1810.HK": {
       "name": "小米集团-W",
-      "latest": 24.88,
-      "change": 0.42,
-      "change_pct": 1.72,
-      "week_high": 25.34,
+      "latest": 25.18,
+      "change": 0.48,
+      "change_pct": 1.94,
+      "week_high": 25.48,
       "week_low": 24.14,
-      "volume": 65455780
+      "volume": 57987178
     },
     "2318.HK": {
       "name": "中国平安",
       "latest": 51.15,
-      "change": 1.29,
-      "change_pct": 2.59,
-      "week_high": 51.25,
-      "week_low": 49.08,
-      "volume": 18742163
+      "change": 0.3,
+      "change_pct": 0.59,
+      "week_high": 51.3,
+      "week_low": 49.26,
+      "volume": 10702325
     },
     "1299.HK": {
       "name": "友邦保险",
-      "latest": 72.85,
-      "change": 1.2,
-      "change_pct": 1.67,
-      "week_high": 73.3,
+      "latest": 73.05,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "week_high": 73.4,
       "week_low": 68.0,
-      "volume": 9836458
+      "volume": 4776652
     },
     "0005.HK": {
       "name": "汇丰控股",
-      "latest": 123.7,
-      "change": 2.8,
-      "change_pct": 2.32,
+      "latest": 123.3,
+      "change": 0.3,
+      "change_pct": 0.24,
       "week_high": 124.6,
       "week_low": 115.5,
-      "volume": 11615983
+      "volume": 8561801
     },
     "0883.HK": {
       "name": "中国海洋石油",
-      "latest": 22.12,
-      "change": 0.52,
-      "change_pct": 2.41,
+      "latest": 21.86,
+      "change": -0.2,
+      "change_pct": -0.91,
       "week_high": 22.54,
-      "week_low": 21.12,
-      "volume": 64767923
+      "week_low": 21.32,
+      "volume": 19709942
     }
   },
   "market_summary": {
-    "up_count": 8,
-    "down_count": 0,
-    "flat_count": 0,
+    "up_count": 4,
+    "down_count": 3,
+    "flat_count": 1,
     "top_gainer": {
-      "symbol": "0700.HK",
-      "name": "腾讯控股",
-      "change_pct": 4.93
+      "symbol": "1810.HK",
+      "name": "小米集团-W",
+      "change_pct": 1.94
     },
     "top_loser": {
-      "symbol": "1299.HK",
-      "name": "友邦保险",
-      "change_pct": 1.67
+      "symbol": "0700.HK",
+      "name": "腾讯控股",
+      "change_pct": -0.94
     }
   },
   "charts": [
@@ -162,43 +162,45 @@
       "code": "HSI",
       "name": "恒生指数",
       "labels": [
-        "12-16",
         "12-17",
         "12-18",
         "12-21",
         "12-22",
-        "12-23"
+        "12-23",
+        "12-24"
       ],
       "values": [
-        21956.81,
         21872.67,
         22006.64,
         22214.8,
-        22712.01
+        22230.68,
+        22593.49,
+        22623.14
       ],
-      "latest": 22712.01,
-      "change_pct": 2.24
+      "latest": 22623.14,
+      "change_pct": 0.13
     },
     {
       "code": "HSCEI",
       "name": "恒生国企指数",
       "labels": [
-        "12-16",
         "12-17",
         "12-18",
         "12-21",
         "12-22",
-        "12-23"
+        "12-23",
+        "12-24"
       ],
       "values": [
-        7487.92,
         7472.74,
         7514.94,
         7603.5,
-        7744.93
+        7581.03,
+        7706.27,
+        7719.32
       ],
-      "latest": 7744.93,
-      "change_pct": 1.86
+      "latest": 7719.32,
+      "change_pct": 0.17
     }
   ]
 }
