@@ -1,45 +1,41 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月24日 04:47
+**生成时间**: 2026年12月25日 04:32
 
 ---
 
 ## 🎯 核心动态
 
-- **LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls**
-  - 来源: Hacker News | 热度: 3分
-  - 链接: https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus
-
-- **Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's**
+- **Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks
+  - 链接: https://github.com/2501224066/yolo-ai
 
-- **OpenAI Daughter Model Poetry Sampler**
+- **Santa is in town with gifts, resetting Gemini quota on Antigravity**
   - 来源: Hacker News | 热度: 2分
-  - 链接: https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+  - 链接: https://twitter.com/_mohansolo/status/2136233307503525904
 
-- **Show HN: Dockyard – a lightweight native desktop dashboard for containers**
+- **Show HN: Quarry – an open-source native database client with an AI helper**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/Dipendra-creator/dockyard
+  - 链接: https://github.com/Dipendra-creator/quarry
 
-- **Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M**
+- **AITA – AI Tax Act**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.calcalistech.com/ctechnews/article/cn64e4wv6
+  - 链接: https://news.ycombinator.com/item?id=51046028
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
 - **LLM**: 出现 3 次
-- **model**: 出现 3 次
-- **OpenAI**: 出现 2 次
+- **training**: 出现 1 次
+- **Gemini**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [When Should Gene Semantics Correct Graph-Based Perturbation ...](http://arxiv.org/abs/2612.38866v1)
-- [Matched Calendar Controls for State-Conditional Conformal Pr...](http://arxiv.org/abs/2612.38862v1)
-- [The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs...](http://arxiv.org/abs/2612.38860v1)
+- [Thinking with Metacognition: Rebalanced Exploration-Exploita...](http://arxiv.org/abs/2612.40806v1)
+- [Manushya-7B: Full-Duplex Spoken Dialogue in Hindi...](http://arxiv.org/abs/2612.40799v1)
+- [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining...](http://arxiv.org/abs/2612.40796v1)
 
 ### 热门项目
 
