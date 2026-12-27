@@ -1,30 +1,18 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月26日 04:29
+**生成时间**: 2026年12月27日 04:10
 
 ---
 
 ## 🎯 核心动态
 
-- **AI-written economics papers are citing papers differently**
+- **Hater's Guide to the AI Bubble**
   - 来源: Hacker News | 热度: 5分
-  - 链接: https://paulgp.substack.com/p/ai-written-economics-papers-are-citing
+  - 链接: https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/
 
-- **Ask HN: Do you believe Anthropic is honoring opt-outs?**
-  - 来源: Hacker News | 热度: 5分
-  - 链接: https://news.ycombinator.com/item?id=51057123
-
-- **Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.**
-  - 来源: Hacker News | 热度: 4分
-  - 链接: https://news.ycombinator.com/item?id=51057259
-
-- **People Who Are Serious About AI Should Make Their Own Hardware**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware
-
-- **Google admits AI search is making 'far fewer people' visit websites**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+- **FDARxBench: Testing LLMs on 17,000 questions about FDA drug labels**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://aclanthology.org/2026.emnlp-main.191/
 
 ## 📊 技术趋势
 
