@@ -1,25 +1,38 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月27日 04:10
+**生成时间**: 2026年12月28日 04:39
 
 ---
 
 ## 🎯 核心动态
 
-- **Hater's Guide to the AI Bubble**
-  - 来源: Hacker News | 热度: 5分
-  - 链接: https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/
+- **‘The elite who are in control do not need to be human,’ says Anthropic engineer**
+  - 来源: Hacker News | 热度: 6分
+  - 链接: https://xxcancel.com/mgrczyk/status/2136614860826067238
 
-- **FDARxBench: Testing LLMs on 17,000 questions about FDA drug labels**
+- **Trump will not sign China AI chip bill but will let it become law**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/
+
+- **Time for Anthropic to Build the Tower**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/
+
+- **Encrypted device-check module found in Claude Desktop (now turned off)**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://aclanthology.org/2026.emnlp-main.191/
+  - 链接: https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md
+
+- **Gmbrank.ai**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://gmbrank.ai
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **LLM**: 出现 3 次
 - **model**: 出现 3 次
-- **training**: 出现 1 次
+- **LLM**: 出现 2 次
+- **training**: 出现 2 次
+- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
