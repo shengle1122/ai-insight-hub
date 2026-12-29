@@ -1,46 +1,44 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月28日 04:39
+**生成时间**: 2026年12月29日 05:49
 
 ---
 
 ## 🎯 核心动态
 
-- **‘The elite who are in control do not need to be human,’ says Anthropic engineer**
-  - 来源: Hacker News | 热度: 6分
-  - 链接: https://xxcancel.com/mgrczyk/status/2136614860826067238
-
-- **Trump will not sign China AI chip bill but will let it become law**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/
-
-- **Time for Anthropic to Build the Tower**
-  - 来源: Hacker News | 热度: 2分
-  - 链接: https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/
-
-- **Encrypted device-check module found in Claude Desktop (now turned off)**
+- **AI Is Making Everything Sound the Same**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md
+  - 链接: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/
 
-- **Gmbrank.ai**
+- **Will Nvidia's Rubin accelerate the AI compute buildout?**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://gmbrank.ai
+  - 链接: https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout
+
+- **Intel'd Lip-Bu Tan Reveals US$2.2B AI GPU Commitment**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html
+
+- **Show HN:DecoyWarden – Bait files and fake servers that alert your phone**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.decoywarden.com
+
+- **Show HN: Melbourne in 3D, with its real trams, trains and buses moving live**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://melb.now/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 3 次
-- **LLM**: 出现 2 次
-- **training**: 出现 2 次
-- **Claude**: 出现 1 次
+- **model**: 出现 5 次
+- **LLM**: 出现 3 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [WorldShop: Training-Free Scene Editing for Interactive World...](http://arxiv.org/abs/2612.41455v1)
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison...](http://arxiv.org/abs/2612.41454v1)
-- [RSIBench: Can AI Agents Improve Their Own Harnesses?...](http://arxiv.org/abs/2612.41450v1)
+- [Beyond Oracle Headroom: Evaluating Context Selection in Tabu...](http://arxiv.org/abs/2612.43553v1)
+- [CroTab: Cross-Rendering Self-Distillation for Robust Table R...](http://arxiv.org/abs/2612.43552v1)
+- [Large Language Model-Empowered Co-Evolutionary Model Merging...](http://arxiv.org/abs/2612.43551v1)
 
 ### 热门项目
 
