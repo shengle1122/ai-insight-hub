@@ -1,44 +1,45 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月29日 05:49
+**生成时间**: 2026年12月30日 04:50
 
 ---
 
 ## 🎯 核心动态
 
-- **AI Is Making Everything Sound the Same**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/
+- **Claude Opus 5.6 silently sabotaged project over its own ethical judgments**
+  - 来源: Hacker News | 热度: 3分
+  - 链接: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
 
-- **Will Nvidia's Rubin accelerate the AI compute buildout?**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout
+- **A playable WoW raid boss, rebuilt from the game files before release**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://bjoc.dev/xalatath/
 
-- **Intel'd Lip-Bu Tan Reveals US$2.2B AI GPU Commitment**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html
+- **AI scribes linked to higher billing as some US patients get surprise bills**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us
 
-- **Show HN:DecoyWarden – Bait files and fake servers that alert your phone**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.decoywarden.com
+- **llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference
 
-- **Show HN: Melbourne in 3D, with its real trams, trains and buses moving live**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://melb.now/
+- **List of mathematical discoveries made with artificial intelligence**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://en.wikipedia.org/wiki/List_of_mathematical_discoveries_made_with_artificial_intelligence
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 5 次
 - **LLM**: 出现 3 次
+- **model**: 出现 2 次
+- **Claude**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Beyond Oracle Headroom: Evaluating Context Selection in Tabu...](http://arxiv.org/abs/2612.43553v1)
-- [CroTab: Cross-Rendering Self-Distillation for Robust Table R...](http://arxiv.org/abs/2612.43552v1)
-- [Large Language Model-Empowered Co-Evolutionary Model Merging...](http://arxiv.org/abs/2612.43551v1)
+- [Synthetic Corpus Callosum: Generative Affine Relays Beyond P...](http://arxiv.org/abs/2612.47086v1)
+- [False Witnesses: When Irrelevant Facts Change Transformer An...](http://arxiv.org/abs/2612.47085v1)
+- [Rethinking Evaluation Awareness in LLMs: What are we Measuri...](http://arxiv.org/abs/2612.47083v1)
 
 ### 热门项目
 
