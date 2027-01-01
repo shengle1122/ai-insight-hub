@@ -1,32 +1,41 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2026年12月31日 04:55
+**生成时间**: 2027年01月01日 05:15
 
 ---
 
 ## 🎯 核心动态
 
-- **Claude sending plain-text chat titles to Sift Science**
-  - 来源: Hacker News | 热度: 8分
-  - 链接: https://twitter.com/DavidRBellamy/status/2138458339247833340
-
-- **Request Your Claude Data**
-  - 来源: Hacker News | 热度: 5分
-  - 链接: https://declauding.org/
-
-- **Recursive game decision-making, moral dilemmas, and AI that learns how you think**
+- **Failure of weak and strong cosmic censorship in vacuum [pdf]**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://sekor.eu.org/vibe-ml/
+  - 链接: https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf
+
+- **Ask HN: Are AI agents living among us?**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://news.ycombinator.com/item?id=51143019
+
+- **AI Predictions for Software Development in 2027**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027
+
+- **You can get a TTS model drunk**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://kantiai.com/drunk/
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **Claude**: 出现 2 次
+- **model**: 出现 4 次
+- **LLM**: 出现 1 次
+- **training**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
+- [Non-Identifiability of Volatility and Stochasticity: Implica...](http://arxiv.org/abs/2612.50958v1)
+- [The Sample Complexity of Private PAC Learning...](http://arxiv.org/abs/2612.50950v1)
+- [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benc...](http://arxiv.org/abs/2612.50941v1)
 
 ### 热门项目
 
