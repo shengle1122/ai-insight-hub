@@ -1,17 +1,13 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "indices": {
     "HSI": {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "latest": 22697.35,
-      "change": -26.46,
-      "change_pct": -0.12,
+      "latest": 22773.48,
+      "change": 49.67,
+      "change_pct": 0.22,
       "history": [
-        {
-          "date": "2026-12-24",
-          "close": 22697.41
-        },
         {
           "date": "2026-12-28",
           "close": 22383.55
@@ -26,21 +22,17 @@
         },
         {
           "date": "2026-12-31",
-          "close": 22697.35
+          "close": 22773.48
         }
       ]
     },
     "HSCEI": {
       "name": "恒生国企指数",
       "symbol": "^HSCE",
-      "latest": 7722.3,
-      "change": -9.82,
-      "change_pct": -0.13,
+      "latest": 7753.47,
+      "change": 21.35,
+      "change_pct": 0.28,
       "history": [
-        {
-          "date": "2026-12-24",
-          "close": 7748.94
-        },
         {
           "date": "2026-12-28",
           "close": 7609.85
@@ -55,7 +47,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 7722.3
+          "close": 7753.47
         }
       ]
     }
@@ -68,7 +60,7 @@
       "change_pct": -1.08,
       "week_high": 359.0,
       "week_low": 345.8,
-      "volume": 9399268
+      "volume": 0
     },
     "9988.HK": {
       "name": "阿里巴巴-SW",
@@ -77,52 +69,52 @@
       "change_pct": -0.67,
       "week_high": 83.8,
       "week_low": 80.05,
-      "volume": 27704817
+      "volume": 0
     },
     "3690.HK": {
       "name": "美团-W",
       "latest": 69.9,
       "change": 0.15,
       "change_pct": 0.22,
-      "week_high": 71.4,
+      "week_high": 71.25,
       "week_low": 68.15,
-      "volume": 17764339
+      "volume": 0
     },
     "1810.HK": {
       "name": "小米集团-W",
-      "latest": 24.5,
-      "change": 0.38,
-      "change_pct": 1.58,
-      "week_high": 25.22,
+      "latest": 24.46,
+      "change": 0.34,
+      "change_pct": 1.41,
+      "week_high": 25.04,
       "week_low": 23.82,
-      "volume": 43147581
+      "volume": 0
     },
     "2318.HK": {
       "name": "中国平安",
-      "latest": 52.4,
-      "change": -0.2,
-      "change_pct": -0.38,
+      "latest": 52.55,
+      "change": -0.05,
+      "change_pct": -0.1,
       "week_high": 52.8,
       "week_low": 51.1,
-      "volume": 10185956
+      "volume": 0
     },
     "1299.HK": {
       "name": "友邦保险",
-      "latest": 73.55,
-      "change": -0.2,
-      "change_pct": -0.27,
+      "latest": 73.5,
+      "change": -0.25,
+      "change_pct": -0.34,
       "week_high": 74.4,
       "week_low": 72.45,
-      "volume": 5108810
+      "volume": 0
     },
     "0005.HK": {
       "name": "汇丰控股",
-      "latest": 122.1,
-      "change": -1.1,
-      "change_pct": -0.89,
+      "latest": 122.2,
+      "change": -1.0,
+      "change_pct": -0.81,
       "week_high": 124.7,
-      "week_low": 121.0,
-      "volume": 6514014
+      "week_low": 122.0,
+      "volume": 0
     },
     "0883.HK": {
       "name": "中国海洋石油",
@@ -131,7 +123,7 @@
       "change_pct": -0.62,
       "week_high": 22.46,
       "week_low": 21.8,
-      "volume": 41521475
+      "volume": 0
     }
   },
   "market_summary": {
@@ -141,7 +133,7 @@
     "top_gainer": {
       "symbol": "1810.HK",
       "name": "小米集团-W",
-      "change_pct": 1.58
+      "change_pct": 1.41
     },
     "top_loser": {
       "symbol": "0700.HK",
@@ -154,41 +146,37 @@
       "code": "HSI",
       "name": "恒生指数",
       "labels": [
-        "12-24",
         "12-28",
         "12-29",
         "12-30",
         "12-31"
       ],
       "values": [
-        22697.41,
         22383.55,
         22496.09,
         22723.81,
-        22697.35
+        22773.48
       ],
-      "latest": 22697.35,
-      "change_pct": -0.12
+      "latest": 22773.48,
+      "change_pct": 0.22
     },
     {
       "code": "HSCEI",
       "name": "恒生国企指数",
       "labels": [
-        "12-24",
         "12-28",
         "12-29",
         "12-30",
         "12-31"
       ],
       "values": [
-        7748.94,
         7609.85,
         7646.54,
         7732.12,
-        7722.3
+        7753.47
       ],
-      "latest": 7722.3,
-      "change_pct": -0.13
+      "latest": 7753.47,
+      "change_pct": 0.28
     }
   ]
 }
