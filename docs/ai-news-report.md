@@ -1,41 +1,46 @@
 # 🤖 AI行业动态简报
 
-**生成时间**: 2027年01月01日 05:15
+**生成时间**: 2027年01月02日 04:45
 
 ---
 
 ## 🎯 核心动态
 
-- **Failure of weak and strong cosmic censorship in vacuum [pdf]**
-  - 来源: Hacker News | 热度: 1分
-  - 链接: https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf
+- **Anthropic shared chat titles and location data with Sift for 18 months**
+  - 来源: Hacker News | 热度: 2分
+  - 链接: https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/
 
-- **Ask HN: Are AI agents living among us?**
+- **Exotic quantum vortexes can be modeled with soap bubbles**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://news.ycombinator.com/item?id=51143019
+  - 链接: https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/
 
-- **AI Predictions for Software Development in 2027**
+- **Mainlog.dev 2026 in Review**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027
+  - 链接: https://mainlog.dev/posts/2026-in-review/
 
-- **You can get a TTS model drunk**
+- **Show HN: Primary-source tracker of 321 AI chip and export-control filings**
   - 来源: Hacker News | 热度: 1分
-  - 链接: https://kantiai.com/drunk/
+  - 链接: https://theglobalaitimes.com/en/tracker/
+
+- **greenServeFE programming language for OpenAI and Google**
+  - 来源: Hacker News | 热度: 1分
+  - 链接: https://huggingface.co/datasets/dominexmacedon/greenServeFE
 
 ## 📊 技术趋势
 
 基于今日数据采集，AI领域关注热点：
-- **model**: 出现 4 次
-- **LLM**: 出现 1 次
+- **model**: 出现 5 次
+- **LLM**: 出现 2 次
+- **OpenAI**: 出现 1 次
 - **training**: 出现 1 次
 
 
 ## 🔍 值得关注
 
 ### 最新论文
-- [Non-Identifiability of Volatility and Stochasticity: Implica...](http://arxiv.org/abs/2612.50958v1)
-- [The Sample Complexity of Private PAC Learning...](http://arxiv.org/abs/2612.50950v1)
-- [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benc...](http://arxiv.org/abs/2612.50941v1)
+- [Silent Influence: How Minimal Inter-Agent Context Shapes LLM...](http://arxiv.org/abs/2612.51184v1)
+- [High-dimensional Bayesian Inversion with Black-box Simulator...](http://arxiv.org/abs/2612.51164v1)
+- [Supervised extrapolation of quantum many-body eigenstates wi...](http://arxiv.org/abs/2612.51148v1)
 
 ### 热门项目
 
